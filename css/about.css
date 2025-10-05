@@ -1,0 +1,144 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+
+
+/* styling of navbar */
+.navbar {
+    background-color: sienna;
+    z-index: 9999;
+}
+
+.navbar ul li {
+    padding-right: 70px;
+}
+
+
+
+/* styling for about page */
+
+.bg1 {
+    position: relative;
+}
+.bg2 {
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.2)), url(../image/img23.jpg);
+    height: 80vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.about1 {
+    padding: 25% 40px;
+}
+
+.story {
+    color: sienna;
+}
+
+.bg3 {
+    background-color: sienna;
+}
+
+.story1 {
+    color: white;
+}
+
+
+
+ /*animation effect using transform property  */
+ .card {
+    display: flex;
+    text-align: center;
+    gap: 30px;
+    padding: 0 10%;
+    margin-top: 20px;
+
+}
+
+.content1 {
+background-color: sienna;
+padding: 20px;
+animation-name: content1;
+transition: 1s;
+animation-duration: 10s;
+animation-iteration-count: infinite;
+}
+.content1 h1 {
+text-align: center;
+}
+
+@keyframes content1 {
+100% {
+    transform: translateY(50px);
+}
+}
+
+.team {
+    padding: 40px 0px;
+}
+
+
+
+/* styling of footer */
+footer {
+    display: flex;
+    justify-content: space-between;
+align-items: first baseline;
+}
+
+footer ul li {
+    display: inline-block;
+    padding: 0px 30px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer a {
+    text-decoration: none;
+    color: white;
+}
+
+/* styling of footer navigation bar to have a white line effect when you tap on any of nav keys */
+footer ul li::after{
+    content: '';
+    height: 2px;
+    width: 0px;
+    background-color: white;
+    display: block;
+    transition: 1s;
+}
+
+footer ul li:hover::after{
+    width: 100%;
+}
+
+.copy{
+    padding-top: 50px;
+}
+
+
+/* styling of footer icons*/
+.icons {
+position: absolute;
+right: 30px;
+bottom: 10px;
+}
+
+.icons i {
+color: white;
+padding: 0px 30px;
+}
+
+.copy {
+position: absolute;
+left: 30px;
+bottom: 0px;
+}
+
+
+

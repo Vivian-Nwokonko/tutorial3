@@ -1,0 +1,123 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+
+
+/* styling of navbar */
+.navbar {
+    background-color: sienna;
+    z-index: 9999;
+}
+
+.navbar ul li {
+    padding-right: 70px;
+}
+
+ /*styling of contact page  */
+
+.bg3 {
+    position: relative;
+}
+
+
+
+/* styling of carousel */
+.carousel-item {
+    height: 80vh;
+}
+
+.carousel-caption h5 {
+font-size: 100px;
+
+}
+
+.online{ color:white;}
+
+.online2{ color: black;}
+
+.third img {
+    height: 80vh;
+}
+@media(max-width: 992px){
+
+    .carousel-item img{
+        height: 50vh;
+    }
+
+    .carousel-caption{
+        padding-bottom: 50px;
+    }
+
+    .carousel-item{
+        height: 50vh;
+    }
+}
+
+
+
+
+
+/* styling of footer */
+footer {
+    display: flex;
+    justify-content: space-between;
+align-items: first baseline;
+}
+
+footer ul li {
+    display: inline-block;
+    padding: 0px 30px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer a {
+    text-decoration: none;
+    color: white;
+}
+
+/* styling of footer navigation bar to have a white line effect when you tap on any of nav keys */
+footer ul li::after{
+    content: '';
+    height: 2px;
+    width: 0px;
+    background-color: white;
+    display: block;
+    transition: 1s;
+}
+
+footer ul li:hover::after{
+    width: 100%;
+}
+
+.copy{
+    padding-top: 50px;
+}
+
+
+.icons {
+position: absolute;
+right: 30px;
+bottom: 10px;
+}
+
+.icons i {
+color: white;
+padding: 0px 30px;
+}
+
+.copy {
+position: absolute;
+left: 30px;
+bottom: 0px;
+}
+
+
+
+
+
+

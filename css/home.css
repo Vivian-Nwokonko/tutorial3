@@ -1,0 +1,265 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+.heading {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* styling of bg1 */
+.bg1 {
+    position: relative;
+   
+}
+
+/* styling of navbar */
+.navbar {
+    background-color: sienna;
+    z-index: 9999;
+}
+
+.navbar ul li {
+    padding-right: 70px;
+}
+
+
+
+
+/* styling of animation */
+
+.bg2{
+    background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.4)), url(../image/img45.jpg);
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    animation-name: bg;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+    animation-delay: 5s;
+    
+    
+}
+
+@keyframes bg{
+    0%{
+        background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.3)), url(../image/img47.jpg);
+    }
+    20%{
+        background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.3)), url(../image/img52.jpg);
+    }    
+    }
+
+
+    .bgcontent{
+        text-align: justify;
+        color: burlywood;
+        padding: 20% 10%;
+    }
+
+    
+
+.bgcontent p{
+    padding: 10px 0;
+    font-size: 20px
+}
+
+.bgcontent h1 {
+    font-size: 60px
+}
+
+
+.bgcontent button {
+    background-color: sienna;
+    padding: 20px 30px;
+    border: none;
+}
+
+.bgcontent button a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+
+
+
+/* styling of welcome page */
+.welcome{ 
+    background-color: white;
+    color: sienna;
+}
+
+
+.welcome1{
+    color: white;
+}
+
+/* styling of about.  */
+
+.bg10 {
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.2)), url(../image/img64.jpg);
+    height: 80vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.about{
+    color: sienna;   
+}
+
+
+/* styling of about continues. this button styling affects ll the buttons within the home page */
+
+.btnn {
+    background-color: sienna;
+    border: none;
+    padding: 10px 20px;
+    margin-bottom: 80px;
+}
+
+.btnn a {
+    text-decoration: none;
+    color: white;
+}
+
+
+/* styling of our gallery */
+
+.gallery {
+    color: black;
+
+}
+
+.gallery1 {
+    color: sienna;
+}
+
+.gallery2{
+    color:black;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.bg4{
+background-color: burlywood;
+}
+
+/* STYLING OF STANDARD */
+
+.standard { 
+    color: sienna;
+    margin: 30px 0px;
+    
+}
+
+.standard3{
+    color: black;
+}
+
+.standard2 {
+    background-color: white;
+}
+
+/* styling for contact page */
+.bg11 {
+    background: url(../image/img69.jpg);
+    height: 80vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+/* styling for latest update */
+.bg7 {
+        background: url(../image/img65.jpg);
+        height: 70vh;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    
+    .update {
+        color: sienna;
+    }
+    
+    .button1 {
+        background-color: sienna;
+        padding: 15px 20px;
+        border-radius: 10px;
+;        border: none;
+    }
+    
+    .button1 a {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+    }
+
+   
+
+    /* styling of footer */
+footer {
+    display: flex;
+    justify-content: space-between;
+align-items: first baseline;
+}
+
+footer ul li {
+    display: inline-block;
+    padding: 0px 30px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer a {
+    text-decoration: none;
+    color: white;
+}
+
+/* styling of footer navigation bar to have a white line effect when you tap on any of nav keys */
+footer ul li::after{
+    content: '';
+    height: 2px;
+    width: 0px;
+    background-color: white;
+    display: block;
+    transition: 1s;
+}
+
+footer ul li:hover::after{
+    width: 100%;
+}
+
+.copy{
+    padding-top: 50px;
+}
+
+
+/* styling of footer icons*/
+.icons {
+position: absolute;
+right: 30px;
+bottom: 10px;
+}
+
+.icons i {
+color: white;
+padding: 0px 30px;
+}
+
+.copy {
+position: absolute;
+left: 30px;
+bottom: 0px;
+}
+
+
+

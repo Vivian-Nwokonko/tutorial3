@@ -1,0 +1,113 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+
+
+/* styling of navbar */
+.navbar {
+    background-color: sienna;
+    z-index: 9999;
+}
+
+.navbar ul li {
+    padding-right: 70px;
+}
+
+
+/* styling of bg5 and bg6 */
+.bg5 {
+    position: relative;
+}
+.bg6 {
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.2)), url(../image/img35.jpg);
+    height: 80vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* styling of accordion */
+
+.faq2 {
+    color: sienna;
+}
+
+
+.faq1 {
+    padding: 25% 40px;
+}
+
+
+
+/* styling of reviews */
+.card-body {
+    background-color: burlywood
+}
+
+.card-header {
+    background-color: sienna;
+}
+
+.card-footer {
+    background-color: sienna;
+}
+
+/* styling of footer */
+footer {
+    display: flex;
+    justify-content: space-between;
+align-items: first baseline;
+}
+
+footer ul li {
+    display: inline-block;
+    padding: 0px 30px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer a {
+    text-decoration: none;
+    color: white;
+}
+
+/* styling of footer navigation bar to have a white line effect when you tap on any of nav keys */
+footer ul li::after{
+    content: '';
+    height: 2px;
+    width: 0px;
+    background-color: white;
+    display: block;
+    transition: 1s;
+}
+
+footer ul li:hover::after{
+    width: 100%;
+}
+
+.copy{
+    padding-top: 50px;
+}
+
+/* styling of footer icons*/
+.icons {
+position: absolute;
+right: 30px;
+bottom: 10px;
+}
+
+.icons i {
+color: white;
+padding: 0px 30px;
+}
+
+.copy {
+position: absolute;
+left: 30px;
+bottom: 0px;
+}
+
